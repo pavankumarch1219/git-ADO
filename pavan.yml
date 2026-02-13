@@ -1,0 +1,8 @@
+pool:
+  name: agent-agni
+
+jobs:
+- job: MyJob
+  displayName: Run on self-hosted agent
+  steps:
+  - script: echo "Hello from agent-agni"
